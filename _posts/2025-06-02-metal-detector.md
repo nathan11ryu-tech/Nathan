@@ -1,9 +1,11 @@
 ---
-title: "감도를 맞추고 나서야 반응한 금속탐지기"
+title: "감도를 맞추고 나서야 반응한 금속탐지기 (Metal Detector)"
 categories: [호원이의 작업실]
 ---
 
 납땜 연습 중인 호원이가 약 4분의 1, 아빠가 나머지를 맡아 금속탐지기를 만들었다. 조립을 마쳐도 반응이 시원찮았다. 감도를 조절해 마침내 작동하는 걸 함께 본 뒤에야 아이를 재웠다.
+
+<p lang="en">Nathan was still practicing his soldering and did about a quarter of the work on our metal detector. Dad did the rest. At first it barely responded. We adjusted the sensitivity and waited until we had seen it work together before calling it bedtime.</p>
 
 ![금속탐지기의 기판을 조립하는 호원이]({{ '/assets/howon/metal-detector-120.jpg' | relative_url }})
 

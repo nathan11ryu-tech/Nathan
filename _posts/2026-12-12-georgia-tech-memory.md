@@ -1,0 +1,9 @@
+---
+date: 2026-12-12T07:00:00+09:00
+title: "어린 호원이의 조지아텍 방문 (Georgia Tech)"
+categories: [호원이의 작업실]
+---
+
+어린 호원이와 애틀랜타에 갔을 때 우리 가족이 함께 찾은 곳은 조지아공대(Georgia Tech)였다. 아빠가 연구원으로 일했던 캠퍼스를 이번에는 아들과 함께 방문했다. 가족 여행을 돌아보며 남기는 기록이다.
+
+<p lang="en">On a family trip to Atlanta when Nathan was little, we took him to Georgia Tech. Dad had worked on that campus as a research scientist. This time he was visiting with his son. We’re writing this as a family recollection.</p>
