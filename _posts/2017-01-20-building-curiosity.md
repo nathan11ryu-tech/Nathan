@@ -1,0 +1,8 @@
+---
+title: "건축공학을 떠올린 아빠 (A Thought about Engineering)"
+categories: [호원이의 작업실]
+---
+
+이날 사진에 아빠가 남긴 말은 한 문장이었다. “첫째 아이가 건축공학과를 가려는걸까요.” 호원이가 어릴 적 아빠가 품었던 질문 하나를 그대로 남겨 둔다.
+
+<p lang="en">Dad left a single question under that day’s photo: “Could my eldest be headed for architectural engineering?” It was a passing thought he wanted to remember from Nathan’s childhood.</p>
