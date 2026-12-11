@@ -8,3 +8,12 @@ categories: [호원이의 작업실]
 ![금속탐지기의 기판을 조립하는 호원이]({{ '/assets/howon/metal-detector-120.jpg' | relative_url }})
 
 ![금속을 가까이 대어 확인하는 모습]({{ '/assets/howon/metal-detector-123.jpg' | relative_url }})
+
+<div class="craft-photo-gallery">
+<a href="{{ '/assets/howon/metal-detector-116.jpg' | relative_url }}"><img src="{{ '/assets/howon/metal-detector-116.jpg' | relative_url }}" alt="감도를 맞추고 나서야 반응한 금속탐지기 관련 사진 1" width="843" height="1124" loading="lazy"></a>
+<a href="{{ '/assets/howon/metal-detector-117.jpg' | relative_url }}"><img src="{{ '/assets/howon/metal-detector-117.jpg' | relative_url }}" alt="감도를 맞추고 나서야 반응한 금속탐지기 관련 사진 2" width="843" height="1124" loading="lazy"></a>
+<a href="{{ '/assets/howon/metal-detector-118.jpg' | relative_url }}"><img src="{{ '/assets/howon/metal-detector-118.jpg' | relative_url }}" alt="감도를 맞추고 나서야 반응한 금속탐지기 관련 사진 3" width="800" height="600" loading="lazy"></a>
+<a href="{{ '/assets/howon/metal-detector-119.jpg' | relative_url }}"><img src="{{ '/assets/howon/metal-detector-119.jpg' | relative_url }}" alt="감도를 맞추고 나서야 반응한 금속탐지기 관련 사진 4" width="800" height="600" loading="lazy"></a>
+<a href="{{ '/assets/howon/metal-detector-121.jpg' | relative_url }}"><img src="{{ '/assets/howon/metal-detector-121.jpg' | relative_url }}" alt="감도를 맞추고 나서야 반응한 금속탐지기 관련 사진 6" width="843" height="1124" loading="lazy"></a>
+<a href="{{ '/assets/howon/metal-detector-122.jpg' | relative_url }}"><img src="{{ '/assets/howon/metal-detector-122.jpg' | relative_url }}" alt="감도를 맞추고 나서야 반응한 금속탐지기 관련 사진 7" width="843" height="1124" loading="lazy"></a>
+</div>

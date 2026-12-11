@@ -8,3 +8,11 @@ categories: [호원이의 작업실]
 ![보안경을 쓰고 조립하는 호원이]({{ '/assets/howon/calculator-126.jpg' | relative_url }})
 
 ![숫자 키와 표시창이 달린 계산기 기판]({{ '/assets/howon/calculator-129.jpg' | relative_url }})
+
+<div class="craft-photo-gallery">
+<a href="{{ '/assets/howon/calculator-125.jpg' | relative_url }}"><img src="{{ '/assets/howon/calculator-125.jpg' | relative_url }}" alt="보안경을 챙겨 쓴 계산기 조립 시간 관련 사진 1" width="800" height="600" loading="lazy"></a>
+<a href="{{ '/assets/howon/calculator-127.jpg' | relative_url }}"><img src="{{ '/assets/howon/calculator-127.jpg' | relative_url }}" alt="보안경을 챙겨 쓴 계산기 조립 시간 관련 사진 3" width="752" height="1008" loading="lazy"></a>
+<a href="{{ '/assets/howon/calculator-128.jpg' | relative_url }}"><img src="{{ '/assets/howon/calculator-128.jpg' | relative_url }}" alt="보안경을 챙겨 쓴 계산기 조립 시간 관련 사진 4" width="800" height="600" loading="lazy"></a>
+<a href="{{ '/assets/howon/calculator-130.jpg' | relative_url }}"><img src="{{ '/assets/howon/calculator-130.jpg' | relative_url }}" alt="보안경을 챙겨 쓴 계산기 조립 시간 관련 사진 6" width="843" height="1124" loading="lazy"></a>
+<a href="{{ '/assets/howon/calculator-131.jpg' | relative_url }}"><img src="{{ '/assets/howon/calculator-131.jpg' | relative_url }}" alt="보안경을 챙겨 쓴 계산기 조립 시간 관련 사진 7" width="843" height="1124" loading="lazy"></a>
+</div>

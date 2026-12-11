@@ -8,3 +8,9 @@ categories: [호원이의 작업실]
 ![장난감을 열어 드러난 스피커]({{ '/assets/howon/toy-speaker-64.jpg' | relative_url }})
 
 ![휴대전화와 스피커를 연결한 모습]({{ '/assets/howon/toy-speaker-67.jpg' | relative_url }})
+
+<div class="craft-photo-gallery">
+<a href="{{ '/assets/howon/toy-speaker-63.jpg' | relative_url }}"><img src="{{ '/assets/howon/toy-speaker-63.jpg' | relative_url }}" alt="고장난 장난감에서 꺼낸 스피커 관련 사진 1" width="675" height="1200" loading="lazy"></a>
+<a href="{{ '/assets/howon/toy-speaker-65.jpg' | relative_url }}"><img src="{{ '/assets/howon/toy-speaker-65.jpg' | relative_url }}" alt="고장난 장난감에서 꺼낸 스피커 관련 사진 3" width="675" height="1200" loading="lazy"></a>
+<a href="{{ '/assets/howon/toy-speaker-66.jpg' | relative_url }}"><img src="{{ '/assets/howon/toy-speaker-66.jpg' | relative_url }}" alt="고장난 장난감에서 꺼낸 스피커 관련 사진 4" width="675" height="1200" loading="lazy"></a>
+</div>

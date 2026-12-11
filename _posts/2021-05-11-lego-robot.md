@@ -8,3 +8,10 @@ categories: [호원이의 작업실]
 ![태블릿 설명서를 보며 조립하는 레고]({{ '/assets/howon/lego-robot-55.jpg' | relative_url }})
 
 ![레고 로봇의 얼굴]({{ '/assets/howon/lego-robot-57.jpg' | relative_url }})
+
+<div class="craft-photo-gallery">
+<a href="{{ '/assets/howon/lego-robot-53.jpg' | relative_url }}"><img src="{{ '/assets/howon/lego-robot-53.jpg' | relative_url }}" alt="밤 열한 시가 넘어도, 레고 로봇 한 조각 더 관련 사진 1" width="675" height="1200" loading="lazy"></a>
+<a href="{{ '/assets/howon/lego-robot-54.jpg' | relative_url }}"><img src="{{ '/assets/howon/lego-robot-54.jpg' | relative_url }}" alt="밤 열한 시가 넘어도, 레고 로봇 한 조각 더 관련 사진 2" width="675" height="1200" loading="lazy"></a>
+<a href="{{ '/assets/howon/lego-robot-56.jpg' | relative_url }}"><img src="{{ '/assets/howon/lego-robot-56.jpg' | relative_url }}" alt="밤 열한 시가 넘어도, 레고 로봇 한 조각 더 관련 사진 4" width="675" height="1200" loading="lazy"></a>
+<a href="{{ '/assets/howon/lego-robot-58.jpg' | relative_url }}"><img src="{{ '/assets/howon/lego-robot-58.jpg' | relative_url }}" alt="밤 열한 시가 넘어도, 레고 로봇 한 조각 더 관련 사진 6" width="675" height="1200" loading="lazy"></a>
+</div>
