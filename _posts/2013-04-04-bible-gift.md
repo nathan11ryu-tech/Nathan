@@ -10,3 +10,7 @@ categories: [호원이의 작업실]
 <p lang="en">A week before Nathan turned one hundred days old, a Bible arrived from Atlanta. Pastor Smith and the congregation at Northside Park Church, the little church we used to attend near our home, had sent him a baby Bible. On the cover was a photo of Nathan, whom we called Seonmul, our “gift.” Inside, everyone from the church had signed their name. Mr. and Mrs. White had also kept in touch through letters, cards and phone calls.</p>
 
 <p lang="en">Nathan had cried for much of the previous evening, and we were both worn out. That little book from so far away gave us a lift just when we needed it. It made us think of Priya, who had decorated a baby album by hand with paper cutouts, and of the friends who had sent gifts from afar. We could hardly imagine a more meaningful gift to place on Nathan’s hundredth-day table the following week.</p>
+
+![호원이의 사진을 넣은 아기 성경책 표지 / The baby Bible with Nathan’s photo on the cover.]({{ '/assets/howon/bible-cover.webp' | relative_url }})
+
+![교회 식구들의 서명과 함께 온 카드 / Signatures from the congregation and the card that came with the Bible.]({{ '/assets/howon/bible-signatures.webp' | relative_url }})
