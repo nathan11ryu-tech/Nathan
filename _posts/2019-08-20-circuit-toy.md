@@ -3,9 +3,9 @@ title: "Trying Circuits That Aren’t in the Manual (설명서 다음 장은 스
 categories: [호원이의 작업실]
 ---
 
-출장에서 돌아오며 사 온 회로 구성 장난감을 호원이가 가지고 놀았다. 아빠 눈에 특히 반가웠던 건 설명서에 나오지 않은 연결도 이리저리 해본다는 점이었다.
-
 <p lang="en">Nathan played with a circuit kit Dad had brought home from a business trip. What pleased Dad most was seeing him try connections of his own after working through the ones in the manual.</p>
+
+출장에서 돌아오며 사 온 회로 구성 장난감을 호원이가 가지고 놀았다. 아빠 눈에 특히 반가웠던 건 설명서에 나오지 않은 연결도 이리저리 해본다는 점이었다.
 
 ![호원이가 연결한 장난감 전자회로]({{ '/assets/howon/circuit-toy-50.jpg' | relative_url }})
 

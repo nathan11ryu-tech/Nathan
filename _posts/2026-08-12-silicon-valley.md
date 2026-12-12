@@ -3,9 +3,9 @@ title: "Visiting Google, Apple, and Intel with Nathan (호원이와 찾은 구�
 categories: [호원이의 작업실]
 ---
 
-2026년 8월, 호원이와 함께 실리콘밸리를 여행하며 구글, 애플, 인텔을 방문했다. 같은 여행에서 샌프란시스코의 금문교에도 들러 가족사진을 남겼다.
-
 <p lang="en">In August 2026, we visited Google, Apple and Intel with Nathan on a family trip to Silicon Valley. On the same trip, we stopped at the Golden Gate Bridge in San Francisco for family photos.</p>
+
+2026년 8월, 호원이와 함께 실리콘밸리를 여행하며 구글, 애플, 인텔을 방문했다. 같은 여행에서 샌프란시스코의 금문교에도 들러 가족사진을 남겼다.
 
 <figure><a href="{{ '/assets/howon/google-tasman.webp' | relative_url }}"><img loading="lazy" src="{{ '/assets/howon/google-tasman.webp' | relative_url }}" alt="구글 태즈먼 캠퍼스 입구 표지판 / The sign at Google’s Tasman Campus."></a><figcaption>구글 태즈먼 캠퍼스 입구 표지판<br><span lang="en">The sign at Google’s Tasman Campus.</span></figcaption></figure>
 

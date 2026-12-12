@@ -3,9 +3,9 @@ title: "A Weekend Exploring Electromagnets and Wireless Power (전자석을 시�
 categories: [호원이의 작업실]
 ---
 
-예전에 직접 만든 전자석 대신 이번에는 구입한 전자석으로 시험해 보고 전력 전송도 함께 살펴봤다. 유도전류 이야기를 바로 이해하는 게 반가웠다. 아빠 말로는 이런 걸 하는 날이면 아들이 먼저 안아준다.
-
 <p lang="en">This weekend we tried a store-bought electromagnet after having made one ourselves before. We also explored power transfer. Dad was glad to see how quickly Nathan understood the idea of induced current. On days like this, Dad says, Nathan is the one who reaches out for a hug first.</p>
+
+예전에 직접 만든 전자석 대신 이번에는 구입한 전자석으로 시험해 보고 전력 전송도 함께 살펴봤다. 유도전류 이야기를 바로 이해하는 게 반가웠다. 아빠 말로는 이런 걸 하는 날이면 아들이 먼저 안아준다.
 
 ![전지와 코일을 연결한 실험 장치]({{ '/assets/howon/induction-147.jpg' | relative_url }})
 
