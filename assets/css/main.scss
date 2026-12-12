@@ -15,3 +15,34 @@
   width: 100%;
   height: auto;
 }
+
+.craft-entry {
+  border-top: 1px solid #d9dfdc;
+  .craft-entry__link {
+    display: grid;
+    align-items: center;
+    padding: 1.1rem 0;
+    color: #202b2c;
+    text-decoration: none;
+  }
+  .craft-entry__link--photo {
+    grid-template-columns: min(24%, 180px) minmax(0, 1fr);
+    gap: clamp(13px, 2.4vw, 26px);
+  }
+  .craft-entry__photo {
+    display: block;
+    width: 100%;
+    aspect-ratio: 45 / 32;
+    object-fit: cover;
+    border-radius: 5px;
+  }
+  time { font: bold 12px/1.4 Arial, sans-serif; color: #526a61; }
+  h2 { margin: 0.22rem 0; padding: 0; border: 0; font: bold clamp(19px, 2.1vw, 25px)/1.2 Georgia, serif; }
+  h2 span { display: block; margin-top: 3px; font: 500 15px/1.45 sans-serif; color: #485652; }
+  p { margin: 0.3rem 0 0; font: 15px/1.45 sans-serif; color: #4e5757; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  a:hover h2, a:focus-visible h2 { text-decoration: underline; }
+}
+@media (max-width: 640px) {
+  .craft-entry .craft-entry__photo { aspect-ratio: 1; }
+  .craft-entry h2 span, .craft-entry p { font-size: 13px; }
+}

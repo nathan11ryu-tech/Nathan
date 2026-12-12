@@ -1,0 +1,21 @@
+{% assign photo = post.header.teaser | default: site.data.list_photos[post.slug] %}
+{% assign photo_url = nil %}
+{% if photo %}
+  {% assign photo_url = photo | relative_url %}
+{% elsif post.content contains '<img ' %}
+  {% assign first_image = post.content | split: '<img ' | slice: 1 | first | split: '>' | first %}
+  {% if first_image contains 'src="' %}
+    {% assign photo_url = first_image | split: 'src="' | last | split: '"' | first %}
+  {% endif %}
+{% endif %}
+{% assign title_parts = post.title | split: ' (' %}
+<article class="craft-entry">
+  <a class="craft-entry__link{% if photo_url %} craft-entry__link--photo{% endif %}" href="{{ post.url | relative_url }}">
+    {% if photo_url %}<img class="craft-entry__photo" src="{{ photo_url | escape }}" alt="" loading="lazy">{% endif %}
+    <div class="craft-entry__text">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time>
+      <h2>{{ title_parts.first | escape }}{% if title_parts.size > 1 %} <span lang="ko">({{ post.title | remove_first: title_parts.first | remove_first: ' (' | escape }}</span>{% endif %}</h2>
+      {% if post.excerpt %}<p>{{ post.excerpt | markdownify | strip_html | strip_newlines | strip | escape }}</p>{% endif %}
+    </div>
+  </a>
+</article>
