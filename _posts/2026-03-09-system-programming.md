@@ -1,6 +1,7 @@
 ---
 title: "The Systems Programming Book Under Nathan’s Pillow (베개 밑의 시스템 프로그래밍 책)"
 categories: [호원이의 작업실]
+tags: ["Coding & AI"]
 ---
 
 <p lang="en">While giving Nathan his eye drops at bedtime, Dad found a systems programming book under his pillow. Nathan explained that he liked to read a little when he felt bored before falling asleep. He had finished the basics of C and had lately been asking about operating systems. Now Dad knew where those questions had come from.</p>

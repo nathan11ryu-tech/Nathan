@@ -1,6 +1,7 @@
 ---
 title: "When a Coding Quiz Is Nathan’s Idea of a Break (쉬는 시간에 고른 놀이, 코딩 퀴즈)"
 categories: [호원이의 작업실]
+tags: ["Coding & AI"]
 ---
 
 <p lang="en">Late on Sunday morning, Dad walked into the living room and found Nathan in a hoodie and earphones, working on coding quizzes. He was eating a burger and had chosen the quizzes for his downtime. To Dad, it really did look like “coding == play.”</p>

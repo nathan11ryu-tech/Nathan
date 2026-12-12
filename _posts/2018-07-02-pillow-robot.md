@@ -1,6 +1,7 @@
 ---
 title: "Nathan’s Robot Makes It Over the Pillow First (베개를 먼저 넘어간 호원이의 로봇)"
 categories: [호원이의 작업실]
+tags: ["Electronics & Robotics", "Crafts & Building"]
 ---
 
 <p lang="en">Nathan and Dad often made things together with Line Blocks. That day they set themselves a challenge: build a robot that could get over a long pillow. Wheels had a harder time with it than you might think. Nathan’s robot was the first to make it across.</p>

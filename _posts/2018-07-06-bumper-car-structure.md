@@ -1,6 +1,7 @@
 ---
 title: "Can Our Structure Stand Up to a Toy Car? (박치기 자동차를 견디는 구조물)"
 categories: [호원이의 작업실]
+tags: ["Math & Science", "Crafts & Building"]
 ---
 
 <p lang="en">Nathan and Dad built a structure to withstand a bump from a toy car. It was a chance to explore two ideas: how spreading a force over a larger area changes the pressure, and how static friction with the floor helps keep a structure from starting to slide.</p>

@@ -2,6 +2,7 @@
 title: "Nathan’s First Keystrokes, Followed by a Grin (호원이의 첫 타이핑)"
 date: 2015-10-24
 categories: [호원이의 작업실]
+tags: ["Everyday Life & Science Visits"]
 ---
 
 <p lang="en">The first time Nathan tapped on a computer keyboard, he filled several lines on the screen. Then he turned around and gave us a big grin. I’m sure I’ll remember that smile longer than anything he typed, so I’m keeping these two photos to mark the occasion.</p>

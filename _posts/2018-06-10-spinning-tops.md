@@ -1,6 +1,7 @@
 ---
 title: "Taking Apart an Old Phone and Building Spinning Tops (전화기를 열고 팽이를 조립한 날)"
 categories: [호원이의 작업실]
+tags: ["Math & Science", "Crafts & Building"]
 ---
 
 <p lang="en">Dad opened a telephone he had used in the United States, hoping to make something for Nathan with its microphone and speaker. He was missing some materials. Mom, meanwhile, had found a motorized spinning top and a magnetic top for the children, so the family put those together. It took Dad back to assembling kits and radios as a boy.</p>

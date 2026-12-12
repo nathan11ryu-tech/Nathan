@@ -1,6 +1,7 @@
 ---
 title: "The Metal Detector Finally Responds (감도를 맞추고 나서야 반응한 금속탐지기)"
 categories: [호원이의 작업실]
+tags: ["Electronics & Robotics"]
 ---
 
 <p lang="en">Nathan was still practicing his soldering and did about a quarter of the work on our metal detector. Dad did the rest. At first it barely responded. We adjusted the sensitivity and waited until we had seen it work together before calling it bedtime.</p>

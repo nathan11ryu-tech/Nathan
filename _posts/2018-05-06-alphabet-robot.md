@@ -1,6 +1,7 @@
 ---
 title: "Nathan’s Toy Robots Face Off (호원이의 로봇 대결)"
 categories: [호원이의 작업실]
+tags: ["Electronics & Robotics"]
 ---
 
 <p lang="en">We went out to a country restaurant with Nathan’s grandparents for a Parents’ Day meal. After two days of outings, Dad was ready for a rest. Back home that evening, though, Nathan’s toy robots were facing off. Dad gave the alphabet robot the edge: it was bigger and could fire its toy missiles one after another.</p>

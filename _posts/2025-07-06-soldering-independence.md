@@ -1,6 +1,7 @@
 ---
 title: "This Time, Nathan Takes the Lead on Soldering (호원이가 맡은 납땜)"
 categories: [호원이의 작업실]
+tags: ["Electronics & Robotics"]
 ---
 
 <p lang="en">That weekend’s electronics kit was a coilgun. What Dad noticed was how much of the work Nathan now did himself. Only a short time earlier Dad had done most of the soldering. This time Nathan handled much of the soldering and assembly on his own. Neither of them was counting it as schoolwork. They simply enjoyed making things together.</p>

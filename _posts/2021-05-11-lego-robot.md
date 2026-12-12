@@ -1,6 +1,7 @@
 ---
 title: "One More Piece for the LEGO Robot, Even After Eleven (밤 열한 시가 넘어도, 레고 로봇 한 조각 더)"
 categories: [호원이의 작업실]
+tags: ["Electronics & Robotics", "Crafts & Building"]
 ---
 
 <p lang="en">When Dad got home, Nathan, then nine by the Korean way of counting age, had the instructions open on a tablet and was building a LEGO robot. It was past eleven, and he was still fitting one piece after another. It reminded Dad of watching him follow instructions and figure out block coding on his own.</p>

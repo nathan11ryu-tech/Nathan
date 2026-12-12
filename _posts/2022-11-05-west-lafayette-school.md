@@ -1,6 +1,7 @@
 ---
 title: "Math, Science, and a Robotics Team at School near Purdue (퍼듀대 앞에서 다닌 초등학교)"
 categories: [호원이의 작업실]
+tags: ["Everyday Life & Science Visits"]
 ---
 
 <p lang="en">While Mom was a visiting researcher at Purdue University, Nathan attended elementary school in West Lafayette, Indiana. Dad went along to take care of the school paperwork when the family arrived that summer. About three months later, the news reaching Dad in Korea sounded just like Nathan. He was writing code for his school robotics team and had earned A grades in two of his favorite subjects, math and science.</p>

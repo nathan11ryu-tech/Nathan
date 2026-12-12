@@ -1,6 +1,7 @@
 ---
 title: "A Bookstore Find Turns into a Water Purification Experiment (서점에서 찾은 물 정화 실험)"
 categories: [호원이의 작업실]
+tags: ["Math & Science"]
 ---
 
 <p lang="en">Nathan went to Kyobo Book Centre with Dad, who was looking for a textbook for the coming semester. They came home with a water science kit. Nathan’s experiment that day was about cleaning water, and the kit featured three methods: filtration, distillation and pasteurization. At the playground, Dad helped a shy Nathan join the older kids for a spinning-top match, then sat down on the ground to cheer them on.</p>

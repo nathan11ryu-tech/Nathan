@@ -1,6 +1,7 @@
 ---
 title: "A Mechanical Typewriter and Nathan’s First C Program (기계식 타자기와 첫 C 실습)"
 categories: [호원이의 작업실]
+tags: ["Coding & AI"]
 ---
 
 <p lang="en">Nathan had done well in math and asked for a mechanical typewriter as his present. As someone who loves retro computers, Dad understood the appeal. The evening before, Nathan had asked about Kali Linux after hearing about it on YouTube. Together they installed it in WSL on his Windows laptop and used GCC to try a little C programming. A typewriter and Linux ended up in the same diary entry.</p>

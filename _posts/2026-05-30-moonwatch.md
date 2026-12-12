@@ -1,6 +1,7 @@
 ---
 title: "Putting the Telescope Back Together for a Look at the Moon (다시 조립한 망원경으로 달을 보다)"
 categories: [호원이의 작업실]
+tags: ["Math & Science"]
 ---
 
 <p lang="en">We had taken Nathan’s telescope apart for the move from West Lafayette. Only recently did we put it back together. On May 30 the Moon was bright, so we took the children outside to look through the telescope and take pictures. Dad ended his note with a nod to the rabbit that Korean folklore places on the Moon: “We’re still looking for the rabbit.”</p>

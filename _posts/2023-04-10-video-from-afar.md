@@ -1,6 +1,7 @@
 ---
 title: "A Video from Far Away Shows Dad What Nathan’s Making (멀리서 아빠에게 보낸 만들기 영상)"
 categories: [호원이의 작업실]
+tags: ["Coding & AI", "Electronics & Robotics"]
 ---
 
 <p lang="en">Nathan, who loves Python and building things with hardware, sent Dad a video of what he was making. Dad had loved electronics kits at about the same age. Watching the video, he was struck again by how nice it was to share a hobby with his son.</p>

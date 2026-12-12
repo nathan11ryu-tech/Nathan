@@ -1,6 +1,7 @@
 ---
 title: "Making a Broken Toy’s Speaker Play Again (고장난 장난감에서 꺼낸 스피커)"
 categories: [호원이의 작업실]
+tags: ["Electronics & Robotics"]
 ---
 
 <p lang="en">Nathan took apart a broken toy and wanted to make its speaker work on its own. Dad thought it might be a little too hard. A while later, he heard sound. Nathan had figured out how to connect the speaker to a phone’s headphone jack using clips.</p>

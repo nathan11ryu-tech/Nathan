@@ -1,6 +1,7 @@
 ---
 title: "A Model Cannon Built Between Math Assignments (과학상자 6호로 만든 모형 대포)"
 categories: [호원이의 작업실]
+tags: ["Crafts & Building"]
 ---
 
 <p lang="en">Nathan kept returning to his building set between stretches of math homework that weekend. Following the manual a little at a time, he finished a model cannon. A while earlier he had tried to recreate the workings of a fax machine with electronic parts, only to run out of components. Dad then tried the secondhand marketplace Karrot for the first time and found a Science Kit No. 6. This weekend he got to see what Nathan had made with it. For a longer project, Dad wondered whether Nathan might enjoy trying his hand at a small self-driving car.</p>

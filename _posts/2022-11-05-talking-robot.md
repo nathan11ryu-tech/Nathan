@@ -1,6 +1,7 @@
 ---
 title: "A Robot That Cries “Ow!” When It Falls (넘어지면 “아파요!” 하는 로봇)"
 categories: [호원이의 작업실]
+tags: ["Coding & AI", "Electronics & Robotics"]
 ---
 
 <p lang="en">Nathan sent Dad a video from far away. His robot was meant to topple over on purpose and then shout, “Ow!” At school he was also working on a robot with a team of friends. His job was to write the code.</p>

@@ -1,6 +1,7 @@
 ---
 title: "Nathan Takes Over Dad’s Chalkboard (아빠 칠판을 차지한 호원이)"
 categories: [호원이의 작업실]
+tags: ["Math & Science"]
 ---
 
 <p lang="en">Nathan loves math and science, and he keeps claiming Dad’s board. Dad had meant the desk and board for his own work, but the children kept finding their own uses for them. That day Nathan had drawn coordinate axes and graphs on the board and was working through the equations alongside them.</p>

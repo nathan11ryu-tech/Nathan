@@ -1,6 +1,7 @@
 ---
 title: "The Circuit Works, but Will It Levitate? (납땜은 끝났는데, 뜰까?)"
 categories: [호원이의 작업실]
+tags: ["Electronics & Robotics", "Math & Science"]
 ---
 
 <p lang="en">Over the holiday, Nathan and Dad worked on a magnetic levitation device. The components were so small that Dad did more of the soldering this time. Some of the LEDs were hard for him even to see, so he left them for another session. The circuit worked, but getting the adjustment right was another matter. They hadn’t managed steady levitation. That evening, when Dad stopped by before a business trip, Nathan had opened the book of Bible passages he liked to read before bed.</p>

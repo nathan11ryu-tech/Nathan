@@ -1,6 +1,7 @@
 ---
 title: "The Telescope Nathan Assembled on His Tenth Birthday (혼자 조립한 열 살 생일 망원경)"
 categories: [호원이의 작업실]
+tags: ["Math & Science"]
 ---
 
 <p lang="en">When Nathan woke up on his tenth birthday, he found that Mom and his little sister had decorated the house overnight. Dad joined in singing happy birthday through the home camera from far away. After much thought, we had picked out a telescope for him. By the time Dad wrote about it, Nathan had already put it together himself. Dad wondered whether it might spark an interest in astrophysics someday and thought back to the New Year’s Day when he first met his son.</p>

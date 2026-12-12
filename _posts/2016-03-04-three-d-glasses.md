@@ -1,6 +1,7 @@
 ---
 title: "Looking at Dad Through 3D Glasses (3D 안경 너머의 아빠)"
 categories: [호원이의 작업실]
+tags: ["Everyday Life & Science Visits"]
 ---
 
 <p lang="en">It was Nathan’s first week at daycare. When he looked at Dad through a pair of 3D glasses, Dad saved the photo with a joke: “Even with those on, I’m not going to pop out at you any more than I already do. :)”</p>

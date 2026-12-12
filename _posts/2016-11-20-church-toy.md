@@ -1,6 +1,7 @@
 ---
 title: "A Toy Made at Church and a Smile Just Like Dad’s (교회에서 만든 장난감)"
 categories: [호원이의 작업실]
+tags: ["Crafts & Building"]
 ---
 
 <p lang="en">Nathan beamed as he held up the toy he had made at church. Looking at him that day, Dad ended up writing about the dimples the two of them shared.</p>

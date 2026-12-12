@@ -1,6 +1,7 @@
 ---
 title: "Name a Story and Nathan Finds the Book (제목만 듣고 자기 책을 찾아오는 아이)"
 categories: [호원이의 작업실]
+tags: ["Everyday Life & Science Visits"]
 ---
 
 <p lang="en">At thirty months old, Nathan surprised us. We thought he was reading the titles on his books. It turned out he remembered them from hearing them so often. Tell him just one detail from a story and he could pick out the right book from his collection.</p>

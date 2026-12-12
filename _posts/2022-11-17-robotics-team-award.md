@@ -1,6 +1,7 @@
 ---
 title: "The Robotics Award Nathan Had to Leave at School (학교에 두고 온 로봇팀 상)"
 categories: [호원이의 작업실]
+tags: ["Electronics & Robotics"]
 ---
 
 <p lang="en">Nathan’s robotics team won a small award while he was living in the United States. He had written a lot of the code and was disappointed to learn that the award would stay at school. For Dad, hearing that Nathan had found a team and contributed to it at his new school was a lovely first milestone.</p>

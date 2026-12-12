@@ -1,6 +1,7 @@
 ---
 title: "The Origami Nathan Carried Home from Preschool (도시락 속 엄마의 종이접기)"
 categories: [호원이의 작업실]
+tags: ["Crafts & Building"]
 ---
 
 <p lang="en">When Nathan was in daycare, his mom folded paper early every morning and tucked her creation into his lunchbox. When the bus brought him home, he would step off clutching that day’s origami. We heard that his friends wished they had one too. What made us happiest was seeing how much it meant to him. Watching him brought back a memory for Dad of being newly married in Atlanta and opening a lunch that Mom had packed for him.</p>

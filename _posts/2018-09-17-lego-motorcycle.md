@@ -1,6 +1,7 @@
 ---
 title: "The LEGO Motorcycle Nathan Built (호원이의 레고 오토바이)"
 categories: [호원이의 작업실]
+tags: ["Crafts & Building"]
 ---
 
 <p lang="en">Dad’s caption that day was short: “My eldest, Nathan’s LEGO motorcycle.” This was the motorcycle among Nathan’s LEGO creations.</p>

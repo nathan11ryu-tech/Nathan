@@ -2,6 +2,7 @@
 date: 2017-04-14T12:00:00+09:00
 title: "Back at Georgia Tech, This Time with My Son (어린 호원이의 조지아텍 방문)"
 categories: [호원이의 작업실]
+tags: ["Everyday Life & Science Visits"]
 ---
 
 <p lang="en">On a family trip to Atlanta when Nathan was little, we took him to Georgia Tech. Dad had worked on that campus as a research scientist. This time he was visiting with his son. We’re writing this as a family recollection.</p>

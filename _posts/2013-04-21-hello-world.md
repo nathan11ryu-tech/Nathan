@@ -1,6 +1,7 @@
 ---
 title: "Dad Prints “Hello World!” on a Baby Shirt (흰 아기 옷에 쓴 첫 인사, Hello World!)"
 categories: [호원이의 작업실]
+tags: ["Everyday Life & Science Visits"]
 ---
 
 <p lang="en">Dad hoped Nathan might take an interest in programming one day. He used an iron-on transfer to put the words “Hello World!” on a plain white baby outfit. Back then we called our baby Seonmul, the Korean word for “gift.” Those words were also the greeting Dad put under his photo.</p>

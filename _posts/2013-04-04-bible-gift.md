@@ -1,6 +1,7 @@
 ---
 title: "A Bible from Atlanta, with Nathan’s Photo on the Cover (호원이의 사진을 표지에 담은 성경책)"
 categories: [호원이의 작업실]
+tags: ["Everyday Life & Science Visits"]
 ---
 
 <p lang="en">A week before Nathan turned one hundred days old, a Bible arrived from Atlanta. Pastor Smith and the congregation at Northside Park Church, the little church we used to attend near our home, had sent him a baby Bible. On the cover was a photo of Nathan, whom we called Seonmul, our “gift.” Inside, everyone from the church had signed their name. Mr. and Mrs. White had also kept in touch through letters, cards and phone calls.</p>

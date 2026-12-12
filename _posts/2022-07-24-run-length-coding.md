@@ -1,6 +1,7 @@
 ---
 title: "How Nathan Figured Out Run-Length Encoding (호원이가 스스로 풀어낸 압축 퀴즈)"
 categories: [호원이의 작업실]
+tags: ["Coding & AI"]
 ---
 
 <p lang="en">Dad gave Nathan a puzzle about run-length coding. When the same value appears several times in a row, you can record the value once along with the number of repetitions. Nathan worked out the idea for himself. Delighted, Dad started telling him about motion prediction in video, then decided to leave that for another day.</p>

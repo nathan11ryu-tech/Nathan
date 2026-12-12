@@ -1,6 +1,7 @@
 ---
 title: "LEGO on Saturday, a Compass Experiment on Sunday (레고를 끝까지, 다음 날은 나침반 실험)"
 categories: [호원이의 작업실]
+tags: ["Math & Science", "Crafts & Building"]
 ---
 
 <p lang="en">On Saturday afternoon, Nathan had a fever of 38°C. After taking a fever reducer, he saw his LEGO build through to the end. Dad could only shake his head in wonder. On Sunday, Nathan read a book about compasses and tried an experiment.</p>

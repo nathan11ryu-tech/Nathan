@@ -1,6 +1,7 @@
 ---
 title: "A Toy Drill That Fits His Workbench (내 작업대에 꼭 맞는 전동 드릴)"
 categories: [호원이의 작업실]
+tags: ["Crafts & Building"]
 ---
 
 <p lang="en">As soon as Nathan got his toy power drill, he took it to his workbench. The bit fit the screws, and he set about tightening and loosening them himself. Recording the moment, Dad imagined the two of them fixing up a classic car in the garage someday. A swing, a chair, and a table were already on his wish list of things to build together.</p>

@@ -1,6 +1,7 @@
 ---
 title: "Nathan’s Science Fair Project Begins with ESP32 Wi-Fi Signals (과학대회의 시작, ESP32로 와이파이 신호 주고받기)"
 categories: [호원이의 작업실]
+tags: ["Coding & AI", "Electronics & Robotics"]
 ---
 
 <p lang="en">Nathan asked for an ESP board for an idea he wanted to enter in his school science fair. His first task was to make a module that could send and receive Wi-Fi signals. He drew on his experience with C++ and Python and turned to Gemini when he got stuck. Watching him reminded Dad of starting a little club with friends who had computers when he was in his first year of middle school.</p>

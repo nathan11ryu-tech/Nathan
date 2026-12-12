@@ -1,6 +1,7 @@
 ---
 title: "Dad Wonders If There’s a Future Engineer in the Family (건축공학을 떠올린 아빠)"
 categories: [호원이의 작업실]
+tags: ["Crafts & Building"]
 ---
 
 <p lang="en">Dad left a single question under that day’s photo: “Could my eldest be headed for architectural engineering?” It was a passing thought he wanted to remember from Nathan’s childhood.</p>

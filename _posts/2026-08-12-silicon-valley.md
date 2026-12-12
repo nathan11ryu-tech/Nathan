@@ -1,6 +1,7 @@
 ---
 title: "Visiting Google, Apple, and Intel with Nathan (호원이와 찾은 구글, 애플, 인텔)"
 categories: [호원이의 작업실]
+tags: ["Everyday Life & Science Visits"]
 ---
 
 <p lang="en">In August 2026, we visited Google, Apple and Intel with Nathan on a family trip to Silicon Valley. On the same trip, we stopped at the Golden Gate Bridge in San Francisco for family photos.</p>

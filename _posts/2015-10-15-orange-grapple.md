@@ -1,6 +1,7 @@
 ---
 title: "A Ride in His Hero’s Recycling Truck (커다란 집게차에 올라탄 날)"
 categories: [호원이의 작업실]
+tags: ["Everyday Life & Science Visits"]
 ---
 
 <p lang="en">To little Nathan, the driver of the orange grapple truck that collected recycling bins was a superhero. When the driver finally let him climb aboard, Nathan hardly knew what to make of it. Once the surprise wore off, he watched the video over and over.</p>

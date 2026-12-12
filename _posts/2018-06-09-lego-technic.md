@@ -1,6 +1,7 @@
 ---
 title: "A Saturday Afternoon with LEGO Technic (토요일의 레고 테크닉)"
 categories: [호원이의 작업실]
+tags: ["Crafts & Building"]
 ---
 
 <p lang="en">On Saturday afternoon we opened a new box of LEGO. Nathan got started on his Technic set. Beside his little sister were pieces from sets we had built and taken apart before. Watching them work reminded Dad how much he had loved the model kits from his neighborhood stationery shop as a boy.</p>

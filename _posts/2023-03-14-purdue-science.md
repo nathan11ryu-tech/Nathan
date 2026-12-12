@@ -1,6 +1,7 @@
 ---
 title: "Saturday Science at Purdue and micro:bit Projects at Home (퍼듀 주말 과학교실과 마이크로비트)"
 categories: [호원이의 작업실]
+tags: ["Math & Science", "Everyday Life & Science Visits"]
 ---
 
 <p lang="en">When Nathan was in elementary school near Purdue, he and his little sister went to a science class for children at the university on weekends. At home, his new favorite thing to tinker with was the micro:bit kit Dad had brought on a visit in February. Nathan built things whenever he had a spare moment. If he got stuck debugging, he called Dad in Korea. Sometimes those calls woke Dad up, but they also let him hear what Nathan was working on.</p>

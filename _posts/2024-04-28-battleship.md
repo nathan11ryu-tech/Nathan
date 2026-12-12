@@ -1,6 +1,7 @@
 ---
 title: "The Last Ship We Couldn’t Find in Battleship (끝내 찾을 수 없었던 배 한 척)"
 categories: [호원이의 작업실]
+tags: ["Everyday Life & Science Visits"]
 ---
 
 <p lang="en">Dad was playing Battleship with Nathan and couldn’t find that last ship anywhere. When the game ended, he saw why. Nathan had stacked one ship on top of another. Dad’s verdict that day was, “Against the rules, but I’ll give you points for originality. :)”</p>

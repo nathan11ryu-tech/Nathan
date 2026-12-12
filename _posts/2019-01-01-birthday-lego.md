@@ -1,6 +1,7 @@
 ---
 title: "Finishing His Birthday LEGO Set Before Bed (생일 저녁, 레고를 다 맞추고 잠들다)"
 categories: [호원이의 작업실]
+tags: ["Crafts & Building"]
 ---
 
 <p lang="en">We bought LEGO on Nathan’s birthday evening. Opening the present was only the beginning. He stayed with the build until he had fitted the last piece, then went to bed.</p>

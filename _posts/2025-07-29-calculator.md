@@ -1,6 +1,7 @@
 ---
 title: "Safety Glasses On, Nathan Builds a Calculator (보안경을 챙겨 쓴 계산기 조립 시간)"
 categories: [호원이의 작업실]
+tags: ["Electronics & Robotics"]
 ---
 
 <p lang="en">This time we soldered a calculator together. Nathan remembered something he had read about lead and made sure to put on his safety glasses. For Dad, it was also one of those days when his teenage son let him give him a big hug.</p>

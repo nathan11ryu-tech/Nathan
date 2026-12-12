@@ -1,6 +1,7 @@
 ---
 title: "This Time, Nathan’s Invention Plays the Xylophone (호원이가 만든 작품, 이번엔 실로폰)"
 categories: [호원이의 작업실]
+tags: ["Coding & AI", "Electronics & Robotics"]
 ---
 
 <p lang="en">The last time Dad wrote about Nathan’s work, he had been coding with blocks. This time, the project Nathan made played the xylophone. Dad shared two videos that day and wrote, “What a wonderful world. ^^”</p>

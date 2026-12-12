@@ -1,6 +1,7 @@
 ---
 title: "A Paper Rabbit and Butterfly in Nathan’s Lunchbox (도시락 속 토끼와 나비)"
 categories: [호원이의 작업실]
+tags: ["Crafts & Building"]
 ---
 
 <p lang="en">Nathan loved origami. Each morning Mom folded something small and tucked it into his lunchbox. Dad could make out a rabbit and a butterfly in this batch, and wondered if another one was a shrimp. Even on mornings filled with studying and housework, Mom found time to fold him a little animal.</p>

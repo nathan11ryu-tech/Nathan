@@ -1,6 +1,7 @@
 ---
 title: "Sunday Experiments for a Boy Who Wants to Be a Scientist (과학자가 되겠다는 말에 꺼낸 실험들)"
 categories: [호원이의 작업실]
+tags: ["Math & Science"]
 ---
 
 <p lang="en">We compared the densities of oil and water and used a dish of water for an experiment about ignition temperature. Our last experiment, an electric motor, didn’t work as planned. Looking through the photos later and figuring out what might have gone wrong became part of the experiment, too.</p>

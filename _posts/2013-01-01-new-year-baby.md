@@ -1,6 +1,7 @@
 ---
 title: "Nathan Arrives 23 Seconds into the New Year (새해 첫 아기, 호원이)"
 categories: [호원이의 작업실]
+tags: ["Everyday Life & Science Visits"]
 ---
 
 <p lang="en">Nathan was born in San Diego on January 1, 2013, exactly 23 seconds after midnight. We called him Seonmul, our “gift.” The next day, reporters came to the hospital to meet the first baby born by vaginal delivery in San Diego that year. After two sleepless nights, Dad stumbled over his words in his first interview. He agreed to go on camera because he wanted Nathan to have the memory someday. When the hospital sent us the news clips, Dad edited them together in iMovie.</p>

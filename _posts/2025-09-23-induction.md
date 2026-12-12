@@ -1,6 +1,7 @@
 ---
 title: "A Weekend Exploring Electromagnets and Wireless Power (전자석을 시험해 보는 주말)"
 categories: [호원이의 작업실]
+tags: ["Electronics & Robotics", "Math & Science"]
 ---
 
 <p lang="en">This weekend we tried a store-bought electromagnet after having made one ourselves before. We also explored power transfer. Dad was glad to see how quickly Nathan understood the idea of induced current. On days like this, Dad says, Nathan is the one who reaches out for a hug first.</p>

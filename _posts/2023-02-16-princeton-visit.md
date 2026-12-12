@@ -1,6 +1,7 @@
 ---
 title: "A Family Road Trip Brings Us to Princeton (미국 동부 가족여행, 프린스턴에 들르다)"
 categories: [호원이의 작업실]
+tags: ["Everyday Life & Science Visits"]
 ---
 
 <p lang="en">In February 2023, after Dad finished his meetings at Purdue, the family set out on a road trip through the eastern United States. Princeton was one of the campuses Nathan and his little sister visited with Mom and Dad. The trip also took us to Carnegie Mellon and New York. Our family was living on opposite sides of the Pacific then, so even the long hours together in the car were welcome.</p>

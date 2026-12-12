@@ -1,6 +1,7 @@
 ---
 title: "Raising a Rhinoceros Beetle from a Grub (애벌레에서 장수풍뎅이까지)"
 categories: [호원이의 작업실]
+tags: ["Math & Science"]
 ---
 
 <p lang="en">Nathan raised a larva he had brought home from daycare until it became an adult rhinoceros beetle. Hoping to release it in a forest with plenty of oak trees, Dad took it along on a trip to Gangwon. He gave it beetle jelly and let it spend the first evening on the balcony. Thinking about letting it go the next day made him realize how attached the family had become.</p>

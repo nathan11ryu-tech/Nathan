@@ -1,6 +1,7 @@
 ---
 title: "Nathan and His Train, James (선물이와 제임스 기차)"
 categories: [호원이의 작업실]
+tags: ["Everyday Life & Science Visits"]
 ---
 
 <p lang="en">Dad captioned the photo “Seonmul and James the Train.” He also wrote about going into Nathan’s room before dawn, watching him sleep and feeling grateful for those few minutes lying beside him.</p>

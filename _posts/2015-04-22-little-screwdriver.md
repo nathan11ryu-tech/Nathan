@@ -1,6 +1,7 @@
 ---
 title: "“Just Like Dad,” with a Little Screwdriver (작은 드라이버로 “아빠처럼, 아빠처럼”)"
 categories: [호원이의 작업실]
+tags: ["Crafts & Building"]
 ---
 
 <p lang="en">The first repair job of the day was a remote-control car. Its lights came on, but it wouldn’t move. While Dad worked on the battery and antenna in the controller, Nathan picked up a little screwdriver of his own. Long after the repair, what Dad remembered was hearing him say, “Just like Dad, just like Dad.”</p>

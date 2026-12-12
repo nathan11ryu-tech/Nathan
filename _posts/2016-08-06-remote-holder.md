@@ -1,6 +1,7 @@
 ---
 title: "A Place for the Remote So It Won’t Go Missing (리모컨을 잃어버리지 않는 방법)"
 categories: [호원이의 작업실]
+tags: ["Crafts & Building"]
 ---
 
 <p lang="en">Little Nathan made a stand for the remote control and a holder for a phone. His reason was straightforward. It was too easy to forget where they had been left, so he wanted a place to keep them up high.</p>

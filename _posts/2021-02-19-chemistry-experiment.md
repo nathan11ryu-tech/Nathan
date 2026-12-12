@@ -1,6 +1,7 @@
 ---
 title: "A Future Robotics Scientist Tries His Hand at Chemistry (로봇 과학자가 꿈인 호원이, 오늘은 화학 실험)"
 categories: [호원이의 작업실]
+tags: ["Math & Science"]
 ---
 
 <p lang="en">When I showed Nathan a video of the Boston Dynamics robots, he told me he wanted to become a robotics scientist. Today he’s doing a chemistry experiment. He also likes looking at cells through his microscope, so I’d say he has a soft spot for science. Watching him brought back memories of my own childhood chemistry experiments.</p>

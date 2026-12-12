@@ -1,6 +1,7 @@
 ---
 title: "Mom Calls for Backup and Dad Joins the Project (엄마의 SOS, 아빠도 합류한 날)"
 categories: [호원이의 작업실]
+tags: ["Crafts & Building"]
 ---
 
 <p lang="en">“Mom sent out an SOS, so Dad was called in as backup.” That was how Dad introduced the day’s photos and video. His thoughts turned to Richard Feynman, whom he affectionately called “Grandpa Feynman.” Watching the Feynman documentary on Netflix always moved him, he wrote.</p>

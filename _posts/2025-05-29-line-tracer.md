@@ -1,6 +1,7 @@
 ---
 title: "A Weekend Spent Soldering a Line-Following Robot (주말의 라인 트레이서)"
 categories: [호원이의 작업실]
+tags: ["Electronics & Robotics"]
 ---
 
 <p lang="en">Last weekend Nathan and Dad soldered together a line-following robot. That same diary entry mentions watching an animated film with his little sister. Two memories of a weekend spent with the kids.</p>

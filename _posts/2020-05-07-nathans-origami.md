@@ -1,6 +1,7 @@
 ---
 title: "What Nathan Folded from Colored Paper (호원이가 색종이로 접은 작품들)"
 categories: [호원이의 작업실]
+tags: ["Crafts & Building"]
 ---
 
 <p lang="en">Nathan loved folding colored paper. On May 7, Dad took three photos of the origami Nathan had made himself. His caption was short: “He loves folding paper and makes some pretty fun things with it. :)”</p>

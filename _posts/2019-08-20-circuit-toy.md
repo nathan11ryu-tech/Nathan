@@ -1,6 +1,7 @@
 ---
 title: "Trying Circuits That Aren’t in the Manual (설명서 다음 장은 스스로)"
 categories: [호원이의 작업실]
+tags: ["Electronics & Robotics"]
 ---
 
 <p lang="en">Nathan played with a circuit kit Dad had brought home from a business trip. What pleased Dad most was seeing him try connections of his own after working through the ones in the manual.</p>
