@@ -1,5 +1,5 @@
 ---
-title: "레고를 끝까지, 다음 날은 나침반 실험 (LEGO and a Compass)"
+title: "LEGO on Saturday, a Compass Experiment on Sunday (레고를 끝까지, 다음 날은 나침반 실험)"
 categories: [호원이의 작업실]
 ---
 

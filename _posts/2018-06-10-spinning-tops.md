@@ -1,5 +1,5 @@
 ---
-title: "전화기를 열고 팽이를 조립한 날 (Spinning Tops)"
+title: "Taking Apart an Old Phone and Building Spinning Tops (전화기를 열고 팽이를 조립한 날)"
 categories: [호원이의 작업실]
 ---
 

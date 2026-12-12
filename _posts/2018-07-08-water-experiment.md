@@ -1,5 +1,5 @@
 ---
-title: "서점에서 찾은 물 정화 실험 (Water Science)"
+title: "A Bookstore Find Turns into a Water Purification Experiment (서점에서 찾은 물 정화 실험)"
 categories: [호원이의 작업실]
 ---
 

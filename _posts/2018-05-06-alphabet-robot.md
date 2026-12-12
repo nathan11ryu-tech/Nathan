@@ -1,5 +1,5 @@
 ---
-title: "호원이의 로봇 대결 (Robot Showdown)"
+title: "Nathan’s Toy Robots Face Off (호원이의 로봇 대결)"
 categories: [호원이의 작업실]
 ---
 

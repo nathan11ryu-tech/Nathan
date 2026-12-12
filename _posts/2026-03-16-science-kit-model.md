@@ -1,5 +1,5 @@
 ---
-title: "과학상자 6호로 만든 모형 대포 (Science Kit No. 6)"
+title: "A Model Cannon Built Between Math Assignments (과학상자 6호로 만든 모형 대포)"
 categories: [호원이의 작업실]
 ---
 

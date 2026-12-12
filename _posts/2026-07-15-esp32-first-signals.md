@@ -1,5 +1,5 @@
 ---
-title: "과학대회의 시작, ESP32로 와이파이 신호 주고받기 (First Wi-Fi Signals)"
+title: "Nathan’s Science Fair Project Begins with ESP32 Wi-Fi Signals (과학대회의 시작, ESP32로 와이파이 신호 주고받기)"
 categories: [호원이의 작업실]
 ---
 

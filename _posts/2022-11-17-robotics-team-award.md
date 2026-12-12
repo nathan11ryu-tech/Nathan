@@ -1,5 +1,5 @@
 ---
-title: "학교에 두고 온 로봇팀 상 (Robotics Team Award)"
+title: "The Robotics Award Nathan Had to Leave at School (학교에 두고 온 로봇팀 상)"
 categories: [호원이의 작업실]
 ---
 

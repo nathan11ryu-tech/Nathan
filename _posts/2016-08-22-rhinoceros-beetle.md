@@ -1,5 +1,5 @@
 ---
-title: "애벌레에서 장수풍뎅이까지 (Raising a Beetle)"
+title: "Raising a Rhinoceros Beetle from a Grub (애벌레에서 장수풍뎅이까지)"
 categories: [호원이의 작업실]
 ---
 

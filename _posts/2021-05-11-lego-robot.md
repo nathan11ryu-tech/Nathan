@@ -1,5 +1,5 @@
 ---
-title: "밤 열한 시가 넘어도, 레고 로봇 한 조각 더 (Late-Night LEGO)"
+title: "One More Piece for the LEGO Robot, Even After Eleven (밤 열한 시가 넘어도, 레고 로봇 한 조각 더)"
 categories: [호원이의 작업실]
 ---
 

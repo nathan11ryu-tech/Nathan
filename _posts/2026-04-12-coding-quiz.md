@@ -1,5 +1,5 @@
 ---
-title: "쉬는 시간에 고른 놀이, 코딩 퀴즈 (Coding for Fun)"
+title: "When a Coding Quiz Is Nathan’s Idea of a Break (쉬는 시간에 고른 놀이, 코딩 퀴즈)"
 categories: [호원이의 작업실]
 ---
 

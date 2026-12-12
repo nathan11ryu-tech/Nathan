@@ -1,5 +1,5 @@
 ---
-title: "호원이의 사진을 표지에 담은 성경책 (A Bible for Nathan)"
+title: "A Bible from Atlanta, with Nathan’s Photo on the Cover (호원이의 사진을 표지에 담은 성경책)"
 categories: [호원이의 작업실]
 ---
 

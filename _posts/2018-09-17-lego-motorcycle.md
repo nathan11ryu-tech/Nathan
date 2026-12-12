@@ -1,5 +1,5 @@
 ---
-title: "호원이의 레고 오토바이 (LEGO Motorcycle)"
+title: "The LEGO Motorcycle Nathan Built (호원이의 레고 오토바이)"
 categories: [호원이의 작업실]
 ---
 

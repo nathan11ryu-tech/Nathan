@@ -1,5 +1,5 @@
 ---
-title: "교회에서 만든 장난감 (A Toy from Church)"
+title: "A Toy Made at Church and a Smile Just Like Dad’s (교회에서 만든 장난감)"
 categories: [호원이의 작업실]
 ---
 

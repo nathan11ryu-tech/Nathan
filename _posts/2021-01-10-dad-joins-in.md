@@ -1,5 +1,5 @@
 ---
-title: "엄마의 SOS, 아빠도 합류한 날 (Dad Joins In)"
+title: "Mom Calls for Backup and Dad Joins the Project (엄마의 SOS, 아빠도 합류한 날)"
 categories: [호원이의 작업실]
 ---
 

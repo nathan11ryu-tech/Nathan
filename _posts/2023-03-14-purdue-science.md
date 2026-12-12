@@ -1,5 +1,5 @@
 ---
-title: "퍼듀 주말 과학교실과 마이크로비트 (Saturday Science)"
+title: "Saturday Science at Purdue and micro:bit Projects at Home (퍼듀 주말 과학교실과 마이크로비트)"
 categories: [호원이의 작업실]
 ---
 

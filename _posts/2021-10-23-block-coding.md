@@ -1,5 +1,5 @@
 ---
-title: "블록 코딩으로 처음 돌려 본 과학상자 모터 (First Motor Code)"
+title: "Getting a Science Kit Motor Spinning with Block Code (블록 코딩으로 처음 돌려 본 과학상자 모터)"
 categories: [호원이의 작업실]
 ---
 

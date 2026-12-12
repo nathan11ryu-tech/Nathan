@@ -1,5 +1,5 @@
 ---
-title: "퍼듀대 앞에서 다닌 초등학교 (School Days near Purdue)"
+title: "Math, Science, and a Robotics Team at School near Purdue (퍼듀대 앞에서 다닌 초등학교)"
 categories: [호원이의 작업실]
 ---
 

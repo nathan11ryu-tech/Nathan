@@ -1,5 +1,5 @@
 ---
-title: "장난감 오토바이에 생긴 전조등 (A Headlight)"
+title: "A Headlight for Nathan’s Toy Motorcycle (장난감 오토바이에 생긴 전조등)"
 categories: [호원이의 작업실]
 ---
 

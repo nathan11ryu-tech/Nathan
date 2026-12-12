@@ -1,5 +1,5 @@
 ---
-title: "납땜은 끝났는데, 뜰까? (Magnetic Levitation)"
+title: "The Circuit Works, but Will It Levitate? (납땜은 끝났는데, 뜰까?)"
 categories: [호원이의 작업실]
 ---
 

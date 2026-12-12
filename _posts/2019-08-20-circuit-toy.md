@@ -1,5 +1,5 @@
 ---
-title: "설명서 다음 장은 스스로 (Beyond the Manual)"
+title: "Trying Circuits That Aren’t in the Manual (설명서 다음 장은 스스로)"
 categories: [호원이의 작업실]
 ---
 

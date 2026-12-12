@@ -1,5 +1,5 @@
 ---
-title: "3D 안경 너머의 아빠 (Through 3D Glasses)"
+title: "Looking at Dad Through 3D Glasses (3D 안경 너머의 아빠)"
 categories: [호원이의 작업실]
 ---
 

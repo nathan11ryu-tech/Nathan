@@ -1,5 +1,5 @@
 ---
-title: "제목만 듣고 자기 책을 찾아오는 아이 (Finding His Books)"
+title: "Name a Story and Nathan Finds the Book (제목만 듣고 자기 책을 찾아오는 아이)"
 categories: [호원이의 작업실]
 ---
 

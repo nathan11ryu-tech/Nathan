@@ -1,5 +1,5 @@
 ---
-title: "호원이가 색종이로 접은 작품들 (Nathan’s Origami)"
+title: "What Nathan Folded from Colored Paper (호원이가 색종이로 접은 작품들)"
 categories: [호원이의 작업실]
 ---
 

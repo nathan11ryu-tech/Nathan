@@ -1,5 +1,5 @@
 ---
-title: "박치기 자동차를 견디는 구조물 (Bumper Car Test)"
+title: "Can Our Structure Stand Up to a Toy Car? (박치기 자동차를 견디는 구조물)"
 categories: [호원이의 작업실]
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "내 작업대에 꼭 맞는 전동 드릴 (At the Workbench)"
+title: "A Toy Drill That Fits His Workbench (내 작업대에 꼭 맞는 전동 드릴)"
 categories: [호원이의 작업실]
 ---
 

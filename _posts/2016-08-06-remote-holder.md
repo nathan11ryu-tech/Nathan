@@ -1,5 +1,5 @@
 ---
-title: "리모컨을 잃어버리지 않는 방법 (Remote Holder)"
+title: "A Place for the Remote So It Won’t Go Missing (리모컨을 잃어버리지 않는 방법)"
 categories: [호원이의 작업실]
 ---
 

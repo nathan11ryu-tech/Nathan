@@ -1,5 +1,5 @@
 ---
-title: "흰 아기 옷에 쓴 첫 인사, Hello World! (Hello, World!)"
+title: "Dad Prints “Hello World!” on a Baby Shirt (흰 아기 옷에 쓴 첫 인사, Hello World!)"
 categories: [호원이의 작업실]
 ---
 

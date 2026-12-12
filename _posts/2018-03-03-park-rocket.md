@@ -1,5 +1,5 @@
 ---
-title: "공원에 로켓을 가져간 날 (Rocket in the Park)"
+title: "A Rocket and a Scooter at Olympic Park (공원에 로켓을 가져간 날)"
 categories: [호원이의 작업실]
 ---
 

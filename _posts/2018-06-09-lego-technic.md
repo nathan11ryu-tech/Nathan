@@ -1,5 +1,5 @@
 ---
-title: "토요일의 레고 테크닉 (LEGO Technic)"
+title: "A Saturday Afternoon with LEGO Technic (토요일의 레고 테크닉)"
 categories: [호원이의 작업실]
 ---
 

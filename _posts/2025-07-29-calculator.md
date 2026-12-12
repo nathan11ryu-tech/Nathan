@@ -1,5 +1,5 @@
 ---
-title: "보안경을 챙겨 쓴 계산기 조립 시간 (Building a Calculator)"
+title: "Safety Glasses On, Nathan Builds a Calculator (보안경을 챙겨 쓴 계산기 조립 시간)"
 categories: [호원이의 작업실]
 ---
 

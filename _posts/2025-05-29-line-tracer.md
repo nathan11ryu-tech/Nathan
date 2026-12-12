@@ -1,5 +1,5 @@
 ---
-title: "주말의 라인 트레이서 (Line-Following Robot)"
+title: "A Weekend Spent Soldering a Line-Following Robot (주말의 라인 트레이서)"
 categories: [호원이의 작업실]
 ---
 

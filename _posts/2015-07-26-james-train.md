@@ -1,5 +1,5 @@
 ---
-title: "선물이와 제임스 기차 (James the Train)"
+title: "Nathan and His Train, James (선물이와 제임스 기차)"
 categories: [호원이의 작업실]
 ---
 

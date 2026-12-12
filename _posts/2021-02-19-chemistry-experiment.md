@@ -1,5 +1,5 @@
 ---
-title: "로봇 과학자가 꿈인 호원이, 오늘은 화학 실험 (Chemistry Day)"
+title: "A Future Robotics Scientist Tries His Hand at Chemistry (로봇 과학자가 꿈인 호원이, 오늘은 화학 실험)"
 categories: [호원이의 작업실]
 ---
 

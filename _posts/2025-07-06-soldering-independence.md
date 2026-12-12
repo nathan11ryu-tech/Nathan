@@ -1,5 +1,5 @@
 ---
-title: "호원이가 맡은 납땜 (Soldering Practice)"
+title: "This Time, Nathan Takes the Lead on Soldering (호원이가 맡은 납땜)"
 categories: [호원이의 작업실]
 ---
 

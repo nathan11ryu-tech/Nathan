@@ -1,5 +1,5 @@
 ---
-title: "기계식 타자기와 첫 C 실습 (Typewriter and C)"
+title: "A Mechanical Typewriter and Nathan’s First C Program (기계식 타자기와 첫 C 실습)"
 categories: [호원이의 작업실]
 ---
 

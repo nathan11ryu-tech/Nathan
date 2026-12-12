@@ -1,5 +1,5 @@
 ---
-title: "호원이가 스스로 풀어낸 압축 퀴즈 (Run-Length Coding)"
+title: "How Nathan Figured Out Run-Length Encoding (호원이가 스스로 풀어낸 압축 퀴즈)"
 categories: [호원이의 작업실]
 ---
 

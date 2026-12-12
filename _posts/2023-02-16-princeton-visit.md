@@ -1,5 +1,5 @@
 ---
-title: "미국 동부 가족여행, 프린스턴에 들르다 (Princeton Visit)"
+title: "A Family Road Trip Brings Us to Princeton (미국 동부 가족여행, 프린스턴에 들르다)"
 categories: [호원이의 작업실]
 ---
 

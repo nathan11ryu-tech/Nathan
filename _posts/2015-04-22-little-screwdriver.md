@@ -1,5 +1,5 @@
 ---
-title: "작은 드라이버로 “아빠처럼, 아빠처럼” (Little Screwdriver)"
+title: "“Just Like Dad,” with a Little Screwdriver (작은 드라이버로 “아빠처럼, 아빠처럼”)"
 categories: [호원이의 작업실]
 ---
 

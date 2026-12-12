@@ -1,5 +1,5 @@
 ---
-title: "건축공학을 떠올린 아빠 (A Thought about Engineering)"
+title: "Dad Wonders If There’s a Future Engineer in the Family (건축공학을 떠올린 아빠)"
 categories: [호원이의 작업실]
 ---
 

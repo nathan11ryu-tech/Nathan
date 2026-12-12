@@ -1,5 +1,5 @@
 ---
-title: "도시락 속 토끼와 나비 (Folded Animals)"
+title: "A Paper Rabbit and Butterfly in Nathan’s Lunchbox (도시락 속 토끼와 나비)"
 categories: [호원이의 작업실]
 ---
 

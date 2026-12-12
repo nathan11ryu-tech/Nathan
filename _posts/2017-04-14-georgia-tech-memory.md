@@ -1,6 +1,6 @@
 ---
 date: 2017-04-14T12:00:00+09:00
-title: "어린 호원이의 조지아텍 방문 (Georgia Tech)"
+title: "Back at Georgia Tech, This Time with My Son (어린 호원이의 조지아텍 방문)"
 categories: [호원이의 작업실]
 ---
 

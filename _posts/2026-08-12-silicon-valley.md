@@ -1,5 +1,5 @@
 ---
-title: "호원이와 찾은 구글, 애플, 인텔 (Silicon Valley)"
+title: "Visiting Google, Apple, and Intel with Nathan (호원이와 찾은 구글, 애플, 인텔)"
 categories: [호원이의 작업실]
 ---
 

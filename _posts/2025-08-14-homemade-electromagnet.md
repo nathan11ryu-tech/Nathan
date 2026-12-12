@@ -1,5 +1,5 @@
 ---
-title: "구리선과 못으로 만든 전자석 (Homemade Electromagnet)"
+title: "An Electromagnet Made from Copper Wire and a Nail (구리선과 못으로 만든 전자석)"
 categories: [호원이의 작업실]
 ---
 

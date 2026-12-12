@@ -1,5 +1,5 @@
 ---
-title: "유치원 졸업날, 호원이가 받은 만들기상 (Graduation Day)"
+title: "Nathan Wins a Making Award on Graduation Day (유치원 졸업날, 호원이가 받은 만들기상)"
 categories: [호원이의 작업실]
 ---
 

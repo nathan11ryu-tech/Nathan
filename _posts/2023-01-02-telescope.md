@@ -1,5 +1,5 @@
 ---
-title: "혼자 조립한 열 살 생일 망원경 (Birthday Telescope)"
+title: "The Telescope Nathan Assembled on His Tenth Birthday (혼자 조립한 열 살 생일 망원경)"
 categories: [호원이의 작업실]
 ---
 

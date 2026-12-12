@@ -1,5 +1,5 @@
 ---
-title: "멀리서 아빠에게 보낸 만들기 영상 (A Video for Dad)"
+title: "A Video from Far Away Shows Dad What Nathan’s Making (멀리서 아빠에게 보낸 만들기 영상)"
 categories: [호원이의 작업실]
 ---
 

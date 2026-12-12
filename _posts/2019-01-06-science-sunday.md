@@ -1,5 +1,5 @@
 ---
-title: "과학자가 되겠다는 말에 꺼낸 실험들 (Sunday Experiments)"
+title: "Sunday Experiments for a Boy Who Wants to Be a Scientist (과학자가 되겠다는 말에 꺼낸 실험들)"
 categories: [호원이의 작업실]
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "커다란 집게차에 올라탄 날 (A Ride in the Truck)"
+title: "A Ride in His Hero’s Recycling Truck (커다란 집게차에 올라탄 날)"
 categories: [호원이의 작업실]
 ---
 

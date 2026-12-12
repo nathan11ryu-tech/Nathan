@@ -1,5 +1,5 @@
 ---
-title: "다시 조립한 망원경으로 달을 보다 (Moonwatch)"
+title: "Putting the Telescope Back Together for a Look at the Moon (다시 조립한 망원경으로 달을 보다)"
 categories: [호원이의 작업실]
 ---
 

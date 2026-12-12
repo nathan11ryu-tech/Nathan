@@ -1,5 +1,5 @@
 ---
-title: "감도를 맞추고 나서야 반응한 금속탐지기 (Metal Detector)"
+title: "The Metal Detector Finally Responds (감도를 맞추고 나서야 반응한 금속탐지기)"
 categories: [호원이의 작업실]
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "전자석을 시험해 보는 주말 (Testing Electromagnets)"
+title: "A Weekend Exploring Electromagnets and Wireless Power (전자석을 시험해 보는 주말)"
 categories: [호원이의 작업실]
 ---
 

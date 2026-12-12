@@ -1,5 +1,5 @@
 ---
-title: "도시락 속 엄마의 종이접기 (Lunchbox Origami)"
+title: "The Origami Nathan Carried Home from Preschool (도시락 속 엄마의 종이접기)"
 categories: [호원이의 작업실]
 ---
 

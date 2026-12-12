@@ -1,5 +1,5 @@
 ---
-title: "끝내 찾을 수 없었던 배 한 척 (The Missing Ship)"
+title: "The Last Ship We Couldn’t Find in Battleship (끝내 찾을 수 없었던 배 한 척)"
 categories: [호원이의 작업실]
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "넘어지면 “아파요!” 하는 로봇 (The Robot Says “Ow!”)"
+title: "A Robot That Cries “Ow!” When It Falls (넘어지면 “아파요!” 하는 로봇)"
 categories: [호원이의 작업실]
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "새해 첫 아기, 호원이 (New Year’s Baby)"
+title: "Nathan Arrives 23 Seconds into the New Year (새해 첫 아기, 호원이)"
 categories: [호원이의 작업실]
 ---
 

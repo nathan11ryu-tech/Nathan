@@ -1,5 +1,5 @@
 ---
-title: "아빠 칠판을 차지한 호원이 (Nathan’s Board)"
+title: "Nathan Takes Over Dad’s Chalkboard (아빠 칠판을 차지한 호원이)"
 categories: [호원이의 작업실]
 ---
 

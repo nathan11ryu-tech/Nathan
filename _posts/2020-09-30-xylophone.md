@@ -1,5 +1,5 @@
 ---
-title: "호원이가 만든 작품, 이번엔 실로폰 (Xylophone Day)"
+title: "This Time, Nathan’s Invention Plays the Xylophone (호원이가 만든 작품, 이번엔 실로폰)"
 categories: [호원이의 작업실]
 ---
 

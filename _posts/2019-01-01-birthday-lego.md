@@ -1,5 +1,5 @@
 ---
-title: "생일 저녁, 레고를 다 맞추고 잠들다 (Birthday LEGO)"
+title: "Finishing His Birthday LEGO Set Before Bed (생일 저녁, 레고를 다 맞추고 잠들다)"
 categories: [호원이의 작업실]
 ---
 

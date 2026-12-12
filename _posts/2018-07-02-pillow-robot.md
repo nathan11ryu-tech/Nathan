@@ -1,5 +1,5 @@
 ---
-title: "베개를 먼저 넘어간 호원이의 로봇 (Pillow Challenge)"
+title: "Nathan’s Robot Makes It Over the Pillow First (베개를 먼저 넘어간 호원이의 로봇)"
 categories: [호원이의 작업실]
 ---
 

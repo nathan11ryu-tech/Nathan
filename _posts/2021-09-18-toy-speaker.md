@@ -1,5 +1,5 @@
 ---
-title: "고장난 장난감에서 꺼낸 스피커 (Salvaged Speaker)"
+title: "Making a Broken Toy’s Speaker Play Again (고장난 장난감에서 꺼낸 스피커)"
 categories: [호원이의 작업실]
 ---
 

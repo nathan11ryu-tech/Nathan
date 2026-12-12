@@ -1,5 +1,5 @@
 ---
-title: "돌잡이에서 로켓을 집다 (First Rocket)"
+title: "At His First Birthday, Nathan Reaches for the Rocket (돌잡이에서 로켓을 집다)"
 categories: [호원이의 작업실]
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "베개 밑의 시스템 프로그래밍 책 (Bedtime Reading)"
+title: "The Systems Programming Book Under Nathan’s Pillow (베개 밑의 시스템 프로그래밍 책)"
 categories: [호원이의 작업실]
 ---
 

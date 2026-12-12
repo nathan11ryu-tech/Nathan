@@ -1,5 +1,5 @@
 ---
-title: "호원이의 첫 타이핑 (First Keystrokes)"
+title: "Nathan’s First Keystrokes, Followed by a Grin (호원이의 첫 타이핑)"
 date: 2015-10-24
 categories: [호원이의 작업실]
 ---
