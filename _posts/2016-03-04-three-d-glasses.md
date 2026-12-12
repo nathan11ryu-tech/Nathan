@@ -9,5 +9,4 @@ categories: [호원이의 작업실]
 
 <div class="craft-photo-gallery">
 <a href="{{ '/assets/howon/three-d-glasses-1.webp' | relative_url }}"><img src="{{ '/assets/howon/three-d-glasses-1.webp' | relative_url }}" alt="3D 안경을 쓴 호원이 / Nathan wearing 3D glasses" width="960" height="540" loading="lazy"></a>
-<a href="{{ '/assets/howon/three-d-glasses-2.webp' | relative_url }}"><img src="{{ '/assets/howon/three-d-glasses-2.webp' | relative_url }}" alt="어린이집에 다니기 시작한 주의 호원이 / Nathan during his first week of daycare" width="528" height="960" loading="lazy"></a>
 </div>
