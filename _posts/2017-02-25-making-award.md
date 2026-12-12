@@ -10,3 +10,7 @@ categories: [호원이의 작업실]
 <p lang="en">Nathan received an <strong>award for making things</strong> on his preschool graduation day. It marked the end of his first year there. We had moved in January, but for the last six weeks we drove him to preschool and picked him up every day. We could still remember the excitement of taking our first child to school for the first time. Now he was coming home with an award.</p>
 
 <p lang="en">Dad wrote that day, “He got an award for making things today. I’m sure everyone got something, but I’m so happy.” Dad could picture Nathan becoming a scientist someday. More than anything, though, he wanted his son to grow up doing whatever he loved.</p>
+
+<div class="craft-photo-gallery">
+<a href="{{ '/assets/howon/making-award-photo-01.webp' | relative_url }}"><img src="{{ '/assets/howon/making-award-photo-01.webp' | relative_url }}" alt="유치원 졸업날, 호원이가 받은 만들기상 (Graduation Day), 1" width="843" height="1132" loading="lazy"></a>
+</div>

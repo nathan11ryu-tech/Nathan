@@ -10,3 +10,9 @@ categories: [호원이의 작업실]
 <p lang="en">Dad gave Nathan a puzzle about run-length coding. When the same value appears several times in a row, you can record the value once along with the number of repetitions. Nathan worked out the idea for himself. Delighted, Dad started telling him about motion prediction in video, then decided to leave that for another day.</p>
 
 <p lang="en">That evening they sat together putting a science kit together. They would be living apart for a while starting in August. Sitting beside his son with the parts between them, Dad was already thinking about how much he would miss him.</p>
+
+<div class="craft-photo-gallery">
+<a href="{{ '/assets/howon/run-length-coding-photo-01.webp' | relative_url }}"><img src="{{ '/assets/howon/run-length-coding-photo-01.webp' | relative_url }}" alt="호원이가 스스로 풀어낸 압축 퀴즈 (Run-Length Coding), 1" width="1067" height="600" loading="lazy"></a>
+<a href="{{ '/assets/howon/run-length-coding-photo-02.webp' | relative_url }}"><img src="{{ '/assets/howon/run-length-coding-photo-02.webp' | relative_url }}" alt="호원이가 스스로 풀어낸 압축 퀴즈 (Run-Length Coding), 2" width="1067" height="600" loading="lazy"></a>
+<a href="{{ '/assets/howon/run-length-coding-photo-03.webp' | relative_url }}"><img src="{{ '/assets/howon/run-length-coding-photo-03.webp' | relative_url }}" alt="호원이가 스스로 풀어낸 압축 퀴즈 (Run-Length Coding), 3" width="1067" height="600" loading="lazy"></a>
+</div>
